@@ -11,8 +11,8 @@ import { Libre_Baskerville } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'Hello\'s Kitty',
-  description: 'Experience the artistry of Jastin Floral Studio. Bespoke arrangements, fresh flowers, and unforgettable botanical designs for every occasion.',
+  title: "Barakuda",
+  description: "Experience the artistry of Jastin Floral Studio. Bespoke arrangements, fresh flowers, and unforgettable botanical designs for every occasion.",
   openGraph: {
     "title": "Jastin Floral Studio",
     "description": "Beautiful, bespoke floral arrangements.",
